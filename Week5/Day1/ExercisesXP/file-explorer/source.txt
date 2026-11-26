@@ -1,0 +1,1 @@
+This text comes from source.txt and will be copied to destination.txt.

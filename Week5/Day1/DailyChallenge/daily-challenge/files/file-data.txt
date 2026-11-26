@@ -1,0 +1,2 @@
+Node.js lets us run JavaScript outside the browser.
+Today I learned modules, npm and the fs module.
