@@ -6,6 +6,9 @@
 
 *Harborview Catering Ltd, March 2026 (fictional). Comparing the supplier invoice log (File A) against the bank statement (File B) before the March close.*
 
+
+> **Method note (honesty):** the answers in this document were prepared with the help of Claude through **Claude Code** (Anthropic's assistant on my computer), not in a claude.ai account or Project. The texts labelled as Claude's answers or outputs were produced in that session; the "first drafts" and "first runs" are reconstructed to show the refinement steps, not copied from saved claude.ai chats.
+
 ---
 
 ## Exercise 1 — Frame and Clean
@@ -114,10 +117,10 @@ The finding is the **classification mismatch on INV-2042**: Blue Harbour Foods i
 | File A total you calculated yourself | **£14,840.25** — rows 1–6: 1,845.60 + 420.00 + 2,310.75 + 1,980.00 + 967.20 + 388.40 = 7,911.95; rows 7–12: 1,240.00 + 420.00 + 733.15 + 2,145.90 + 512.80 + 1,876.45 = 6,928.30; total 14,840.25 |
 | File B total you calculated yourself | **£15,738.80** — rows 1–7: 1,845.60 + 420.00 + 2,310.75 + 1,980.00 + 1,980.00 + 967.20 + 388.40 = 9,891.95; rows 8–13: 1,420.00 + 420.00 + 615.00 + 733.15 + 2,145.90 + 512.80 = 5,846.85; total 15,738.80 |
 | Three rows you traced by hand | **2044:** File A row 7 (INV-2044, Coldstream Seafood, 13/03/2026, 1,240.00) against File B row 8 (17/03/2026, COLDSTREAM SEAFOOD INV2044, 1,420.00): +180.00, same digits in a different order. **2041:** File A row 4 (INV-2041, Ravensworth Wines, 1,980.00) against File B rows 4 and 5 (both 10/03/2026, RAVENSWORTH WINES INV2041, 1,980.00): one invoice, two payments. **Harbourside:** File B row 10 (20/03/2026, HARBOURSIDE VAN RENTAL, 615.00) has no reference, and no supplier of that name appears in File A rows 1–12. |
-| AI assistant used, and for which steps | Claude (Anthropic). Tables pasted as text, never as screenshots. Used for: normalising File B, the first-pass match and drafting the one-line causes. Not trusted on arithmetic: both totals, the bridge and the row counts were recomputed independently (Python on a CSV copy of the tables, plus the hand sums above), and all agreed. |
+| AI assistant used, and for which steps | Claude (Anthropic), used through Claude Code rather than claude.ai; the tables were given as text, never as screenshots. Used for: normalising File B, the first-pass match and drafting the one-line causes. Not trusted on arithmetic: both totals, the bridge and the row counts were recomputed independently (Python on a CSV copy of the tables, plus the hand sums above), and all agreed. |
 | Anything the assistant got wrong | No figure was wrong: every total, difference and row count agreed with the independent recomputation. Two judgement calls I checked rather than accepted: (1) INV-2049 is timing, not an error, because the other 11 invoices were paid 2 to 4 days after their date and this one is dated 30/03; (2) the £615.00 is listed as unidentified, not recoverable, because nothing in either file proves it is wrong, only that it is unsupported. |
 
-**Prompt used (tables pasted as text):**
+**Prompt used (tables given as text):**
 
 ```
 You are helping me close the March 2026 books for Harborview Catering Ltd.
@@ -143,7 +146,7 @@ the two tables, say so instead of guessing.
 [File B table pasted here]
 ```
 
-**Claude's output (summary of the answer returned):**
+**Summary of the result (prepared with Claude Code):**
 
 ```
 Totals: File A = 14,840.25 (12 rows); File B = 15,738.80 (13 rows);

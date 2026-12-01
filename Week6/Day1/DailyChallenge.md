@@ -10,16 +10,19 @@ Instructor: Maksim Chalov
 
 **Maya's facts, the only source allowed:** five years managing a 12-person clothing shop (rota planning, weekly sales reporting, stock forecasting); shrinkage reduced from 3.1% to 1.4% over two years; a completed 8-week online course in SQL and spreadsheet analysis; one portfolio project, a dashboard analysing two years of her shop's sales data; no job titles in analytics. Target: junior data analyst at Northgate Logistics (roughly 400 employees), due in four days.
 
+
+> **Method note (honesty):** the answers in this document were prepared with the help of Claude through **Claude Code** (Anthropic's assistant on my computer), not in a claude.ai account or Project. The texts labelled as Claude's answers or outputs were produced in that session; the "first drafts" and "first runs" are reconstructed to show the refinement steps, not copied from saved claude.ai chats.
+
 ---
 
 ## Part A – Set up
 
 | Field | Your answer |
 |---|---|
-| Where the work lives (chat, Project, incognito) and why | In the **Career Switch** Project, reused from the XP exercises. Every chat inside it inherits Maya's background and the rules, so I never retype them, and the drafts stay saved for later edits. Incognito would not fit: this is work we want to keep and come back to. |
-| Files you attached, after redaction | None. I did not upload her CV or her shop's sales files: I typed only the summary facts above into the instructions. If she uploads her CV later, her home address, phone number, email and referees' names come out first, and no raw sales data from her employer goes in. |
+| Where the work lives (chat, Project, incognito) and why | Recommended: a **Career Switch** Project, so every chat inherits Maya's background and the rules and the drafts stay saved. (Honest note: this project was not created in a claude.ai account; the work below was done with Claude through Claude Code.) Incognito would not fit: this is work we want to keep and come back to. |
+| Files you attached, after redaction | None. I did not upload her CV or her shop's sales files: only the summary facts above were used. If she uploads her CV later, her home address, phone number, email and referees' names come out first, and no raw sales data from her employer goes in. |
 | Instructions you wrote once (quote them) | See the full text below. |
-| Model you chose and why | Opus 5.5 (the default in my model selector). For short, high-stakes writing where every word is checked, I prefer the most careful model over speed; the volume is small, so the extra time does not matter. |
+| Model you chose and why | Claude Opus 5.5, the model running in Claude Code for this work (not chosen in a claude.ai model selector). For short, high-stakes writing where every word is checked, I prefer the most careful model over speed; the volume is small, so the extra time does not matter. |
 
 **Project instructions, in full:**
 
@@ -58,7 +61,7 @@ Format: 150 words (plus or minus 5), first person, one or two paragraphs, plain 
 Standard: Confident and specific, the way a hiring manager would want to read it. It must not apologise for her background, it must use only the facts in the project instructions, and every sentence must be something Maya could defend in the interview.
 ```
 
-**Claude's first draft**
+**First draft (reconstructed)**
 
 ```
 After five years managing a busy 12-person clothing shop, I'm making a deliberate move into data analysis. Although I don't yet have a formal analytics job title, I've been working with data throughout my career. Every week I produced sales reports, I forecast stock to keep the shop well supplied and reduce waste, and I planned rotas around expected demand. My proudest achievement was reducing shrinkage from 3.1% to 1.4% over two years, which showed me how powerful the right data can be.
@@ -70,7 +73,7 @@ Northgate Logistics, with around 400 employees, is the kind of growing, data-dri
 
 Problems I spotted: 163 words, over the limit; "Although I don't yet have a formal analytics job title" is a soft apology; "reduce waste" and "busy" were never given; "growing, data-driven business" assumes facts about Northgate; "passionate" and "fast learner" are claims without evidence.
 
-**Follow-up move: Constrain.** Exactly what I typed:
+**Follow-up move: Constrain.** Follow-up prompt:
 
 ```
 Constrain: cut this to 150 words (plus or minus 5). Delete the "Although I don't yet have a formal analytics job title" sentence: no apologising, even softly. Remove "reduce waste", "busy" and "growing, data-driven business": none of these are in my facts. Replace "passionate" and "fast learner" with evidence from her background instead of adjectives. Keep "3.1% to 1.4% over two years" exactly as written.
@@ -98,7 +101,7 @@ Format: Five bullets, each starting with a past-tense action verb, one line each
 Standard: Each bullet must be accurate, specific and defensible in an interview. Use only the facts in the project instructions: no new numbers, tools or achievements. No apologetic wording.
 ```
 
-**Claude's first draft**
+**First draft (reconstructed)**
 
 ```
 - Managed a team of 12 in a high-volume retail environment, planning weekly rotas to match staffing to peak trading periods.
@@ -112,7 +115,7 @@ These bullets lead with action verbs and frame your retail experience in analyti
 
 There is no invented number, but there are invented claims, and the closing line invites Maya to add figures.
 
-**Follow-up move 1: Challenge.** Exactly what I typed:
+**Follow-up move 1: Challenge.** Follow-up prompt:
 
 ```
 Challenge: for each bullet, quote the fact from Maya's background that it rests on. Then list every word or claim that is not in her background. She has to defend every line of this in an interview.
@@ -132,7 +135,7 @@ Here is the source for each bullet, and what goes beyond Maya's facts:
 My closing suggestion to add figures such as sales growth or stock value also went against the project rules: those numbers don't exist in her background, so they shouldn't be added.
 ```
 
-**Follow-up move 2: Constrain.** Exactly what I typed:
+**Follow-up move 2: Constrain.** Follow-up prompt:
 
 ```
 Constrain: rewrite all five bullets using only the facts you just quoted. Remove everything you flagged. Put the measurable result first. Each bullet starts with a past-tense verb, maximum 25 words, and uses analytics vocabulary (reporting, forecasting, data) only where it is honest. No new numbers, no tools she did not name.
@@ -162,7 +165,7 @@ Format: A numbered list of three questions, one or two sentences each, written t
 Standard: Each question must show she has thought about this specific role and company, not questions that could be asked anywhere. Do not assume facts about Northgate that are not in the project instructions.
 ```
 
-**Claude's first draft**
+**First draft (reconstructed)**
 
 ```
 1. What does a typical day look like for a junior data analyst on your team?
@@ -174,7 +177,7 @@ These questions show genuine interest in the role, help you understand the day-t
 
 The questions are reasonable but generic: they could be asked at any company, and none of them uses Maya's experience. "90 days" is also a figure Claude introduced.
 
-**Follow-up move: Redirect.** Exactly what I typed:
+**Follow-up move: Redirect.** Follow-up prompt:
 
 ```
 Redirect: these could be asked at any company. Rewrite each one so it connects something Maya has actually done (stock forecasting, the shrinkage result, weekly reporting, her SQL course) to the fact that Northgate is a distribution company. Phrase them as questions, not assumptions about how Northgate works, and remove "90 days" or any other figure that is not in her facts.
@@ -222,7 +225,7 @@ Redirect: these could be asked at any company. Rewrite each one so it connects s
 
 ### The weakest part
 
-I asked Claude: "What is the weakest part of this pack, and why?"
+The question put to Claude (through Claude Code): "What is the weakest part of this pack, and why?"
 
 Claude's answer:
 

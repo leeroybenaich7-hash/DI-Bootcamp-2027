@@ -6,6 +6,9 @@
 
 *To: CFO, Harborview Catering Ltd — March 2026 close — sent Thursday 2 April 2026, evening. Files: A = supplier invoice log, B = bank statement, C = purchase order register.*
 
+
+> **Method note (honesty):** the answers in this document were prepared with the help of Claude through **Claude Code** (Anthropic's assistant on my computer), not in a claude.ai account or Project. The texts labelled as Claude's answers or outputs were produced in that session; the "first drafts" and "first runs" are reconstructed to show the refinement steps, not copied from saved claude.ai chats.
+
 ---
 
 ## Exercise 1 — The One-Page Summary
@@ -75,7 +78,7 @@ March costs us £2,160 that we can get back today: Ravensworth Wines was paid £
 | Bridge closing figure vs the bank total | Bridge closes at **15,738.80**; bank total **15,738.80** ✓ (difference 0.00) |
 | Row accounting across all three files | **Log ↔ bank:** 12 log rows, 13 bank rows. 10 matched at the same amount; exceptions: 1 duplicate (bank row 5), 1 value mismatch (INV-2044), 1 bank payment with no invoice (Harbourside); 1 timing item (INV-2049, not an exception). 10 + 1 + 1 = 12 log rows; 10 + 1 + 1 + 1 = 13 bank rows. **PO ↔ log:** 12 POs. 10 matched at the same amount; 1 value mismatch (PO-782); 1 open PO with no invoice (PO-789, not an exception); 1 invoice with no PO (INV-2048). **Total: 6 exceptions, 5 with cash and 1 with no cash.** |
 | Three rows you traced by hand | **INV-2044:** log row 7 (Coldstream Seafood, 13/03/2026, 1,240.00) = PO-784 (1,240.00), but bank row 8 (17/03/2026, COLDSTREAM SEAFOOD INV2044) = 1,420.00: +180.00. **INV-2042:** log row 5 (Blue Harbor Foods Ltd, 967.20) = bank row 6 (967.20), but PO-782 (Blue Harbour Foods) approved 850.00: +117.20, and the PO confirms the two names are one supplier. **Harbourside:** bank row 10 (20/03/2026, HARBOURSIDE VAN RENTAL, 615.00) has no reference and does not appear in the log or the PO register. |
-| AI assistant used, and for which steps | Claude (Anthropic), with the three tables pasted as text. Used for normalising references and supplier names, the first-pass three-way match and drafting the page. Totals, the bridge and every row count were recomputed independently (Python on a CSV copy of the tables, plus the hand sums above). |
+| AI assistant used, and for which steps | Claude (Anthropic), used through Claude Code rather than claude.ai, with the three tables given as text. Used for normalising references and supplier names, the first-pass three-way match and drafting the page. Totals, the bridge and every row count were recomputed independently (Python on a CSV copy of the tables, plus the hand sums above). |
 | Anything the assistant got wrong | No figure was wrong: every total and count agreed with the independent recomputation. What I checked myself rather than accepted: INV-2049 is timing, not an exception (11 of 12 invoices were paid 2–4 days after their date); the £615.00 is unidentified, not recoverable, since nothing proves it is wrong, only that it is unsupported; and the £630.00 paid outside approval is a control breach, not cash at risk, since the suppliers did invoice those amounts. |
 
 ---

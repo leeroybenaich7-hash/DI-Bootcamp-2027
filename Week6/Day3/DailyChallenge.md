@@ -8,6 +8,9 @@ Week 6, Day 3: Working With Documents in Claude. Parts 1 to 4.
 
 Scenario (fictional): I am the Operations Coordinator at Meridian Supplies Ltd. On 2 October 2026, Elena Marsh (Procurement Manager, Harborview Group) sent a formal complaint. The weekly operations meeting discussed it on 6 October 2026. Priya Raman, Head of Operations, wants the reply drafted for her review by Thursday. The files used are meridian_client_complaint.docx, meridian_ops_meeting_transcript.docx and meridian_supplier_agreement.pdf, all attached to the Claude chat.
 
+
+> **Method note (honesty):** the answers in this document were prepared with the help of Claude through **Claude Code** (Anthropic's assistant on my computer), not in a claude.ai account or Project. The texts labelled as Claude's answers or outputs were produced in that session; the "first drafts" and "first runs" are reconstructed to show the refinement steps, not copied from saved claude.ai chats.
+
 ---
 
 ## Part 1: The ninety-second brief
@@ -50,9 +53,9 @@ suggest replies or remedies, do not assign blame (to Meridian or anyone else),
 and do not soften the client's position.
 ```
 
-**First run and refinement.** My first instruction said "rank the issues by importance". Claude listed them in the letter's order (late deliveries, damage, invoicing, communication) and put the tracking problem last, even though the letter says it is the point Harborview's operations director is "most unhappy about". The instruction was not clear enough about whose ranking counts. I added "the way Harborview sees it" to the reader line and the sentence "any statement about who is most unhappy outranks the order of the paragraphs" to the task, then ran it again.
+**First run and refinement (reconstructed, not saved from a real chat).** My first instruction said "rank the issues by importance". Claude listed them in the letter's order (late deliveries, damage, invoicing, communication) and put the tracking problem last, even though the letter says it is the point Harborview's operations director is "most unhappy about". The instruction was not clear enough about whose ranking counts. I added "the way Harborview sees it" to the reader line and the sentence "any statement about who is most unhappy outranks the order of the paragraphs" to the task, then ran it again.
 
-### The brief (Claude's output, final run)
+### The brief (final version, prepared with Claude Code)
 
 **What went wrong.** In August and September Harborview had late deliveries, damaged goods and two disputed invoice charges, and was repeatedly told goods were out for delivery when they were not. Informal complaints fixed nothing.
 
@@ -166,7 +169,7 @@ listed them. Date: [DATE OF SENDING]. Sign off: Priya Raman, Head of
 Operations, Meridian Supplies Ltd.
 ```
 
-### The final draft (Claude's output, third run)
+### The final draft (final version, prepared with Claude Code)
 
 > Meridian Supplies Ltd · 44 Calloway Street, Manchester M2 4PL
 >
@@ -210,7 +213,7 @@ Body length: about 300 words, not counting addresses, the subject line and the s
 | The hard one | The tracking failure comes first and is called "our failure" with no reference to a partner or system. The draft also admits we knew. |
 | Gaps | Five visible [TO BE DECIDED] placeholders: tracking fix, late-delivery explanation, settlement of the damage claim, fuel-surcharge breakdown, and changes before November. |
 
-### What changed between my first attempt and my last
+### What changed between the first attempt and the last (earlier drafts reconstructed)
 
 1. **Invented timescale.** The first draft said: "We will issue a credit note for £57.15 within five working days." Nobody set a date. I added "No date for the credit note has been set" to decision 3 and "Do not promise any timescale" to the boundary.
 2. **The tracking problem explained away.** The first draft said: "This arose because our logistics partner's system records consignments as out for delivery when they are scanned at the depot." That blames Kestrel and fails "the hard one". I added: own it plainly in the first substantive paragraph, do not blame or name the partner, do not call it a technical issue.

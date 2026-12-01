@@ -8,6 +8,9 @@ Week 6, Day 2: Basic Prompting Admin Masterclass. Parts A, B and C.
 
 Role for this kit: administrative coordinator at Larkfield Community Trust (fictional). It has 22 staff, 60 volunteers and one community centre.
 
+
+> **Method note (honesty):** the answers in this document were prepared with the help of Claude through **Claude Code** (Anthropic's assistant on my computer), not in a claude.ai account or Project. The texts labelled as Claude's answers or outputs were produced in that session; the "first drafts" and "first runs" are reconstructed to show the refinement steps, not copied from saved claude.ai chats.
+
 ---
 
 ## Part A: My Three Templates
@@ -121,7 +124,7 @@ Other requirements from the brief: the Draft template has a closed fact list, a 
 
 The fictional task: a local group hired the Hall, overran its finish time and left the Hall uncleared. We are keeping part of the deposit. My first draft is accurate but reads like a penalty notice, and we want the group to book again.
 
-### Question 1: The filled-in request I sent
+### Question 1: The filled-in request
 
 ```
 ROLE
@@ -153,7 +156,7 @@ CONSTRAINTS
 - Do not add apologies, excuses or promises that are not in the original.
 ```
 
-### Question 2: The answer, exactly as it came back
+### Question 2: The answer (produced with Claude Code, not in claude.ai)
 
 ```
 Dear [HIRER],

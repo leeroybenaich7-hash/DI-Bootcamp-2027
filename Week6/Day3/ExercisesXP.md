@@ -6,7 +6,10 @@
 
 Week 6, Day 3: Working With Documents in Claude. Exercises 1 and 2.
 
-Scenario (fictional): I am the Operations Coordinator at Meridian Supplies Ltd, Manchester. I report to Priya Raman, Head of Operations. The files were attached to a Claude chat: meridian_supplier_agreement.pdf, meridian_q3_budget.xlsx, meridian_client_complaint.docx and meridian_ops_meeting_transcript.docx.
+Scenario (fictional): I am the Operations Coordinator at Meridian Supplies Ltd, Manchester. I report to Priya Raman, Head of Operations. The course files were read with Claude through Claude Code (not attached to a claude.ai chat): meridian_supplier_agreement.pdf, meridian_q3_budget.xlsx, meridian_client_complaint.docx and meridian_ops_meeting_transcript.docx.
+
+
+> **Method note (honesty):** the answers in this document were prepared with the help of Claude through **Claude Code** (Anthropic's assistant on my computer), not in a claude.ai account or Project. The texts labelled as Claude's answers or outputs were produced in that session; the "first drafts" and "first runs" are reconstructed to show the refinement steps, not copied from saved claude.ai chats.
 
 ---
 
@@ -55,7 +58,7 @@ instead of guessing. No legal advice, no negotiating recommendations, and no
 information from outside this PDF.
 ```
 
-### 2. The briefing table (Claude's output, final run)
+### 2. The briefing table (final version, prepared with Claude Code)
 
 **Where Meridian is exposed**
 
@@ -83,7 +86,7 @@ information from outside this PDF.
 
 ### 4. Verification note
 
-**First run and refinement.** My first instruction asked Claude to "list the main risks in this contract as a table". The result did not answer two of the five questions properly. For question 2 it said only "written notice, 90 days before expiry", with no calendar date and nothing on recorded delivery. For question 5 it quoted the insurance levels in 9.1 (£2,000,000 goods in transit, £5,000,000 public liability) as "what Meridian can recover". That is wrong: 9.1 is cover Kestrel must hold, not a limit on what Meridian can claim. I did not fix the table by hand. I rewrote the instruction to list the five questions word for word, ask for the date calculation and require exact figures, then ran it again. The tables above come from that second run.
+**First run and refinement (reconstructed, not saved from a real chat).** My first instruction asked Claude to "list the main risks in this contract as a table". The result did not answer two of the five questions properly. For question 2 it said only "written notice, 90 days before expiry", with no calendar date and nothing on recorded delivery. For question 5 it quoted the insurance levels in 9.1 (£2,000,000 goods in transit, £5,000,000 public liability) as "what Meridian can recover". That is wrong: 9.1 is cover Kestrel must hold, not a limit on what Meridian can claim. I did not fix the table by hand. I rewrote the instruction to list the five questions word for word, ask for the date calculation and require exact figures, then ran it again. The tables above come from that second run.
 
 **What I opened in the PDF and what I found:**
 
@@ -189,7 +192,7 @@ I opened the transcript and the budget workbook (both sheets) and checked the no
 **Unassigned actions.** There are three, and the notes list all of them as UNASSIGNED:
 1. **The shared-drive folder check.** Priya said "Somebody in Ops needs to do that this month. Let's park who". It has a hard deadline (Marcus: before the end of October, or the migration slips to January) and no owner. It is the action most likely to be forgotten.
 2. **The £57.15 credit note.** "Credit it" was decided, but nobody was asked to raise it.
-3. **The Bristol variation.** Priya said "Put it on the list for the Douglas conversation" in reply to Tom, but did not name him. In my first run Claude gave this action to Tom and the credit note to Daniel, which is exactly the guessing the rule forbids. I added "or from who the chair seemed to be talking to" to the rule and ran it again. Both now show UNASSIGNED.
+3. **The Bristol variation.** Priya said "Put it on the list for the Douglas conversation" in reply to Tom, but did not name him. In the first run (reconstructed), Claude gave this action to Tom and the credit note to Daniel, which is exactly the guessing the rule forbids. I added "or from who the chair seemed to be talking to" to the rule and ran it again. Both now show UNASSIGNED.
 
 Aisha's inbox search is marked "offered, not confirmed": she said "I can search", but nobody asked her to.
 

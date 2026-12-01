@@ -8,7 +8,10 @@ Week 6, Day 2: Basic Prompting Admin Masterclass. Exercises 1 and 2.
 
 Scenario: I am the administrative coordinator at Larkfield Community Trust (fictional). It has 22 staff, around 60 volunteers and one community centre.
 
-Assistant used for both exercises: Claude.
+Assistant used for both exercises: Claude, through Claude Code (not a claude.ai chat).
+
+
+> **Method note (honesty):** the answers in this document were prepared with the help of Claude through **Claude Code** (Anthropic's assistant on my computer), not in a claude.ai account or Project. The texts labelled as Claude's answers or outputs were produced in that session; the "first drafts" and "first runs" are reconstructed to show the refinement steps, not copied from saved claude.ai chats.
 
 ---
 
@@ -50,7 +53,7 @@ THE LIMITS
 - Plain, friendly wording. No exclamation marks, no "exciting news".
 ```
 
-### Question 2: The answer I received
+### Question 2: The answer (produced with Claude Code)
 
 ```
 Subject: Office move on Tuesday 14 April – 8 Mill Road, UPSTAIRS
@@ -132,7 +135,7 @@ Charges for external room hire are unchanged. Internal use remains free of charg
 the arrangements after six months and welcomes feedback through the usual channels.
 ```
 
-### Question 2: The answer I received
+### Question 2: The answer (produced with Claude Code)
 
 ```
 1. Through the booking form, at least three working days in advance. Telephone bookings and direct messages to staff will no longer be recorded, and the room will be treated as unbooked.

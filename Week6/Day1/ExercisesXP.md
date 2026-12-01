@@ -8,11 +8,14 @@ Instructor: Maksim Chalov
 
 *Reminder: Maya Okonkwo is a fictional character used throughout this course so that everyone works on the same material.*
 
+
+> **Method note (honesty):** the answers in this document were prepared with the help of Claude through **Claude Code** (Anthropic's assistant on my computer), not in a claude.ai account or Project. The texts labelled as Claude's answers or outputs were produced in that session; the "first drafts" and "first runs" are reconstructed to show the refinement steps, not copied from saved claude.ai chats.
+
 ---
 
 ## Exercise 1 – Interface Scavenger Hunt
 
-Maya has just created her Claude account and cannot follow advice about a tool she cannot navigate. These are the six controls, described the way I found them in the claude.ai web interface.
+Maya has just created her Claude account and cannot follow advice about a tool she cannot navigate. These are the six controls, described from the claude.ai web interface (from Anthropic's help pages; not re-checked click by click in a live account for this document).
 
 ### Question 1 – The six controls
 
@@ -27,13 +30,13 @@ Maya has just created her Claude account and cannot follow advice about a tool s
 
 ### Question 2 – Your Project instructions
 
-I opened **Projects** in the left sidebar, clicked **New project**, named it **Career Switch**, and wrote these instructions in the "Instructions" box of the project:
+The setup: open **Projects** in the left sidebar, click **New project**, name it **Career Switch**, and paste these instructions in the "Instructions" box. (I did not create this project in a claude.ai account; this is the text I would use.)
 
 ```
 Maya Okonkwo, 26, is moving from five years managing a 12-person clothing shop (rota planning, weekly sales reporting, stock forecasting) into junior data analyst roles, and needs help with her applications, CV and portfolio. Never present her retail background as something to apologise for, and never invent figures, tools or achievements she has not given you.
 ```
 
-To check that the instructions took effect, I started a chat inside the project and typed: "What do you already know about me, and what should we work on first?" Claude answered by naming Maya's five years of shop management, her move into junior data analyst roles and the three applications due next week, and suggested starting with the CV, without my having repeated any of it. The instructions were inherited.
+The check to run once the project exists: start a chat inside it and type "What do you already know about me, and what should we work on first?". If the instructions took effect, Claude names Maya's shop background and her move into junior data analyst roles without being told again. I could not run this check, because the project was not created in claude.ai.
 
 ### Question 3 – Why a Project?
 
@@ -41,7 +44,7 @@ Maya, pasting your background works, but you will forget a detail one day, and C
 
 ### Question 4 – Project instructions or memory?
 
-I would put it in the **Project instructions**. In terms of reach, the fact only matters for her job search, and the Career Switch project is exactly where that work happens; memory would carry it into every chat, including the dinner-idea ones where it is noise. In terms of lifespan, project instructions stay word for word until Maya edits them, whereas memory is a summary Claude builds and updates itself, so the exact wording can drift. When she lands the job, she updates one box instead of hunting for what Claude remembered.
+I would put it in the **Project instructions**. In terms of reach, the fact only matters for her job search, and a Career Switch project is exactly where that work would happen; memory would carry it into every chat, including the dinner-idea ones where it is noise. In terms of lifespan, project instructions stay word for word until Maya edits them, whereas memory is a summary Claude builds and updates itself, so the exact wording can drift. When she lands the job, she updates one box instead of hunting for what Claude remembered.
 
 ---
 
@@ -84,7 +87,7 @@ Standard: Confident, plain English that a hiring manager would read to the end. 
 
 ### Question 4 – Run both and compare
 
-**Output from Maya's original prompt**
+**Output from Maya's original prompt** (produced with Claude Code, not in claude.ai)
 
 ```
 Of course! I'd be happy to help you write a cover letter. To make it as strong as possible, it would help to know a bit more:
@@ -119,7 +122,7 @@ A few general tips:
 If you share the job description and a bit about your experience, I can draft a tailored cover letter for you!
 ```
 
-**Output from your rewritten prompt**
+**Output from your rewritten prompt** (produced with Claude Code, not in claude.ai)
 
 ```
 Dear Hiring Manager,
