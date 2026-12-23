@@ -1,0 +1,10 @@
+Resources:
+- cities://list (list_cities)
+Tools:
+- get_weather: Return simple (static) weather info for a supported city.
+cities://list ->
+Paris
+London
+NYC
+get_weather(Paris) -> {'city': 'Paris', 'temp_c': 21, 'condition': 'sunny'}
+get_weather(Tokyo) -> {'error': 'Unsupported city: Tokyo. Try one of: Paris, London, NYC'}

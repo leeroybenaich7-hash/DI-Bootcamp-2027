@@ -1,0 +1,7 @@
+Resources: []
+Resource templates:
+- greeting://{name} (greet)
+Tools:
+- add: Return the sum of two integers.
+greeting://hello -> Hello, hello!
+add(1, 7) -> 8
